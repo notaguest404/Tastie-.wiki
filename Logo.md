@@ -1,5 +1,4 @@
-
-#-BLUE
+#BLUE
 ![](https://i.imgur.com/ynyIT98.png)
-#-RED
+#RED
 ![](https://i.imgur.com/1EDO1WA.png)
