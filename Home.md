@@ -1,1 +1,1 @@
-Welcome to the Tastie- wiki!
+Welcome to the Tastie! wiki.
