@@ -16,3 +16,4 @@ The objective of the Recipe site is to help the user manage recipes in a way tha
 - Tag mechanism for recipes, to ease up the search algorithm.
 - Make the experience as personalized as possible.
 - Focus the content of recipes.
+- Implement social media mechanism, such as: profile picture, bios ...
