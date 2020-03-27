@@ -11,3 +11,6 @@ The objective of the Recipe site is to help the user manage recipes in a way tha
 
 # Our Approach:
 - Turn the CookBook concept into a social web application.
+- Recipes will be seen as a post, that could be shared and liked.
+- The application will be designed to resemble food and everything related to it.
+- Tag mechanism for recipes, to ease up the search algorithm.
