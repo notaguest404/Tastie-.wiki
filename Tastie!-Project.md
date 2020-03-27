@@ -1,6 +1,6 @@
 Welcome to the Tastie! wiki.
 
-# Proposal
+# Proposal:
 The objective of the Recipe site is to help the user manage recipes in a way that will make them easyto follow.(Some) User Stories:
 - User can add a recipe containing the recipe title, meal type (breakfast, lunch, supper, or snack), number of people it serves, its difficulty level (beginner, intermediate, advanced), the list of ingredients (including theiramounts), and the preparation steps.
 - User can click a recipe title to edit the current recipe card with a new recipe.•User can see a list of recipe titles.
