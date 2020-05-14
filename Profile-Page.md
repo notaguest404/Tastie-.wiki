@@ -1,5 +1,10 @@
-Things to implement:
-- A profile picture;
-- A short bios;
-- Feed with recipes uploaded or shared by the user;
-- Menu to interact with another pages;
+This page contains user data, which can be updated at any time.
+
+**The data are as follows:**
+* Name
+* Username
+* Email
+* Bios (optional)
+* Profile Photo (optional)
+
+![](https://i.imgur.com/UTWtXZf.png)
