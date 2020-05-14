@@ -1,8 +1,8 @@
 On this page it is possible to view a recipe for any user.
 It is also possible to update or delete your own recipes.
 
-Functionalities
-View recipe:
+**Functionalities**
+_View recipe:_
 * Ingredients
 * Difficulty
 * Servings
