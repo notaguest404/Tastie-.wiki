@@ -14,3 +14,8 @@
 ![](https://i.imgur.com/l31Lx87.png)
 
 ![](https://i.imgur.com/HQYYOBH.png)
+
+
+### **Third logotype draft:**
+
+![](https://i.imgur.com/20xOsAf.png)
