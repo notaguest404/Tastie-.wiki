@@ -1,6 +1,6 @@
 Welcome to the Tastie wiki! Here you can find the following topics on your *right*:
 
-**Home**: It's this page!
+**Homepage Wiki**: It's this page!
 
 **Tastie! Project**: It's an about page talking about our project.
 
